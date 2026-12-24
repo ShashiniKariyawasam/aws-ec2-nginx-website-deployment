@@ -1,4 +1,3 @@
-# aws-ec2-nginx-website-deployment
 # AWS EC2 Static Website Deployment with Nginx and HTTPS
 
 ## Project Overview
